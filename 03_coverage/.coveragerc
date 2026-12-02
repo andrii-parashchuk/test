@@ -1,0 +1,11 @@
+[run]
+source = app.py
+branch = true
+
+[report]
+show_missing = True
+omit =
+    test_*.py
+    */tests/*
+    */__init__.py
+    */.venv/*

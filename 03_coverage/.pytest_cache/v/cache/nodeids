@@ -1,0 +1,12 @@
+[
+  "test_app.py::test_invalid_sides",
+  "test_app.py::test_only_triangle_without_assert",
+  "test_app.py::test_rectangle",
+  "test_app.py::test_rectangle_without_assert",
+  "test_app.py::test_square",
+  "test_app.py::test_triangle",
+  "test_unittest.py::TestShapesUnittest::test_invalid_sides",
+  "test_unittest.py::TestShapesUnittest::test_rectangle_angles",
+  "test_unittest.py::TestShapesUnittest::test_square_angles",
+  "test_unittest.py::TestShapesUnittest::test_triangle_angles"
+]
