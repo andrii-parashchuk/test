@@ -1,0 +1,30 @@
+name: Manual and Multi-Job Workflow
+
+on:
+  workflow_dispatch:
+    inputs:
+      username:
+        description: "Хто запускає завдання"
+        required: false
+        default: "Executer"
+        type: string
+  schedule:
+    - cron: "0 11 * * 1" # Щопонеділка о 11:00 UTC
+
+jobs:
+  name_one:
+    name: Run first Job
+    steps:
+      - name: First run
+        run: echo "First"
+
+      - name: Send greeting
+        if: inputs.username != 'Executer'
+        run: echo "Hello ${{ inputs.username }}"
+
+  name_two:
+    name: Run Second Job
+    needs: name_one
+    steps:
+      - name: Second run
+        run: echo "Second"
